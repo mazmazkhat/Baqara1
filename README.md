@@ -1,6 +1,6 @@
 # Baqarah Together
 
-A private, mobile-friendly web app for a family of six to read **Surah Al-Baqarah** every day, track their own progress, and encourage one another gently, without rankings or pressure.
+A private, mobile-friendly app for a family of six to read **Surah Al-Baqarah** every day, track their own progress, and encourage one another gently, without rankings or pressure.
 
 > This application is a reading and tracking tool. It is not a source of religious rulings.
 
